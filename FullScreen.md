@@ -38,4 +38,4 @@ const SlideStyles = {
 Result:
 <br />
 
-[arrow_controls.webm](https://user-images.githubusercontent.com/49946791/198693464-85d94184-115a-4f97-8e77-f10439ae1d84.webm)
+[full_screen.webm](https://user-images.githubusercontent.com/49946791/198693518-f10cf7cb-2f21-4c78-9d60-ffda4a8db5b1.webm)
