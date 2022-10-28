@@ -5,3 +5,38 @@ The `Slide` component represents a slide in your presentation, only one `Slide` 
 |-----|-----------|-------------|---------------|
 |transition | false | The default transition applied to the slide, check the [Transitions]() page for more info. | Defaults to the `defaultSlideTransition` prop given to the wrapper `Astonish` component.
 | sx | false | Styles applied to this component. | N/A
+
+## Examples
+
+```jsx
+import { Astonish, FadeInTransition, Preview, Slide } from "astonish";
+
+function Presentation() {
+  return (
+    <Astonish defaultSlideTransition={FadeInTransition} slideSx={SlideStyles}>
+      <Slide sx={{ background: "hotpink" }}>I'm the first slide!</Slide>
+
+      <Slide sx={{ background: "royalblue" }}>I'm the second!</Slide>
+
+      <Slide sx={{ background: "limegreen" }}>I'm the third</Slide>
+
+      <Preview />
+    </Astonish>
+  );
+}
+
+export default Presentation;
+
+const SlideStyles = {
+  display: "flex",
+  flexDirection: "column",
+  justifyContent: "center",
+  alignItems: "center",
+  fontSize: "32px",
+  fontFamily: "Arial, Helvetica, Ubuntu, sans-serif",
+};
+```
+
+Result:
+
+![slide](https://user-images.githubusercontent.com/49946791/198686325-28a8f39d-0892-4720-af6a-0eebbf406636.gif)
