@@ -3,7 +3,7 @@ Using the `Preview` component, you will get a preview list of all of your slides
 ## Component API
 |Prop | Required? | Description | Default Value |
 |-----|-----------|-------------|---------------|
-| name | false | The name displayed on the top of the component pane | `"Preview"`
+| name | false | The name displayed on the top of the component pane. | `"Preview"`
 | sx | false | Styles applied to this component. | N/A
 | paneSx | false | Styles applied to the preview pane component. | N/A
 | slideSx | false | Styles applied to preview slides insides the list. | N/A
