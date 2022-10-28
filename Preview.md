@@ -7,4 +7,4 @@ Using the `Preview` component, you will get a preview list of all of your slides
 | paneSx | false | Styles applied to the preview pane component. | N/A
 | slideSx | false | Styles applied to preview slides insides the list. | N/A
 | renderSlidePreview | false | Allows you to make the construct the slides list by yourself, to get the most customization possible :) | N/A
-| defaultPosition | false | The initial position of the preview component, can be `left`, `right,`top`, and `bottom`. In case this component is draggable, the user can change this component position in real time. | N/A
+| defaultPosition | false | The initial position of the preview component, possible values are `left`, `right`, `top`, and `bottom`. In case this component is draggable, the user can change this component position in real time. | N/A
