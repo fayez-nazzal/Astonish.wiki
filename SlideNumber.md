@@ -38,5 +38,5 @@ const SlideStyles = {
 
 Result:
 <br />
-![ezgif-1-8b4f297a45](https://user-images.githubusercontent.com/49946791/198687088-0c64fdd8-4944-4562-983f-6bc5e4a81045.gif)
+![slide_number](https://user-images.githubusercontent.com/49946791/198687572-3758fe6e-b12e-4489-aeb3-6bcf29a1b268.gif)
 
