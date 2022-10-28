@@ -9,11 +9,11 @@ The `Slide` component represents a slide in your presentation, only one `Slide` 
 ## Examples
 
 ```jsx
-import { Astonish, FadeInTransition, Preview, Slide } from "astonish";
+import { ArrowControls, Astonish, FullScreen, Preview, Slide } from "astonish";
 
 function Presentation() {
   return (
-    <Astonish defaultSlideTransition={FadeInTransition} slideSx={SlideStyles}>
+    <Astonish slideSx={SlideStyles}>
       <Slide sx={{ background: "hotpink" }}>I'm the first slide!</Slide>
 
       <Slide sx={{ background: "royalblue" }}>I'm the second!</Slide>
@@ -21,6 +21,8 @@ function Presentation() {
       <Slide sx={{ background: "limegreen" }}>I'm the third</Slide>
 
       <Preview />
+      <ArrowControls />
+      <FullScreen />
     </Astonish>
   );
 }
@@ -35,6 +37,7 @@ const SlideStyles = {
   fontSize: "32px",
   fontFamily: "Arial, Helvetica, Ubuntu, sans-serif",
 };
+
 ```
 
 Result:
