@@ -5,10 +5,10 @@
 |-----|-----------|-------------|---------------|
 | id  | true | A unique identifier for this pane component | N/A
 | name | true | The display name of this pane component | N/A
-| width | true | The width of this pane component ( When it is on the left/right position ) | N/A
-| height | true | The height of this pane component ( When it is on the top/bottom position ) | N/A
-| widthHorizontal | false | The width of this pane component ( When it is on the top/bottom position ) | N/A
-| heightVertical | false | The height of this pane component ( When it is on the left/right position ) | N/A
+| width | true | The width of this pane component (When it is on the left/right position) | N/A
+| height | true | The height of this pane component (When it is on the top/bottom position) | N/A
+| widthHorizontal | false | The width of this pane component (When it is on the top/bottom position) | N/A
+| heightVertical | false | The height of this pane component (When it is on the left/right position) | N/A
 | sx | false | Styles applied to this pane component
 
 
