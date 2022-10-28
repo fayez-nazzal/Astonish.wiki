@@ -1,0 +1,1 @@
+Use the side nav for reading the API of Astonish components.
