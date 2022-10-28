@@ -1,1 +1,1 @@
-Welcome to the astonish wiki!
+Welcome Astonish Wiki!
