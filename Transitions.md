@@ -1,9 +1,9 @@
 Astonish allows slide transitions, built using the well known `Framer Motion` library, comes with a list of built-in transitions, those are:
-* SlideToLeftTransition
-* SlideToRightTransition
-* SlideToBottomTransition
-* SlideToTopTransition
-* FadeInTransition
+* `SlideToLeftTransition`
+* `SlideToRightTransition`
+* `SlideToBottomTransition`
+* `SlideToTopTransition`
+* `FadeInTransition`
 
 You can also create your custom transition using our `createTransition` function
 ```jsx
