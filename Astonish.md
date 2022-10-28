@@ -1,6 +1,6 @@
 `Astonish` component is the only required component of all, it simply gives it's children the power in order to Astonish!
 
-## Component API
+# Component API
 |Prop | Required? | Description | Default Value |
 |-----|-----------|-------------|---------------|
 |theme| false      | The global theme of your presentation, accepts `theme-ui` theme object. | ```{colors: {primary: "#3ec3c5" ,background: "#fafbfc","preview-background": "#fafbfc","previewbox-shadow": "0 0 8px #0000001a","fullscreen-icon": "#3ec3c5","arrow-icon":"#3ec3c5","slide-number": "#3ec3c5",overlay: "#44444425","overlay-border": "",}}```
