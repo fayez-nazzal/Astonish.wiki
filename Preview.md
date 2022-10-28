@@ -57,7 +57,8 @@ const SlideStyles = {
   fontFamily: "Arial, Helvetica, Ubuntu, sans-serif",
 };
 ```
-#### Result:
+Result:
+<br />
 ![preview_default](https://user-images.githubusercontent.com/49946791/198679760-6b184b7d-29fd-4dfd-b9df-47581608085c.gif)
 
 ### Draggable pane
@@ -106,6 +107,7 @@ const SlideStyles = {
 };
 ```
 
-#### Result:
+Result:
+<br />
 ![preview_draggable gif](https://user-images.githubusercontent.com/49946791/198679306-c99b3ac1-b1f9-4ca2-8323-465dbc765046.gif)
 
